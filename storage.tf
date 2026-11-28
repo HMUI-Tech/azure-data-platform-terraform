@@ -11,7 +11,7 @@ resource "azurerm_storage_account" "lake" {
   account_tier             = "Standard"
   account_kind             = "StorageV2"
   account_replication_type = "ZRS" # survives a zone outage; GRS if cross-region recovery is required
-  is_hns_enabled           = true # hierarchical namespace = ADLS Gen2
+  is_hns_enabled           = true  # hierarchical namespace = ADLS Gen2
 
   min_tls_version                   = "TLS1_2"
   https_traffic_only_enabled        = true
